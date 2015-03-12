@@ -39,7 +39,7 @@ VoIP
 
 #Tâches à effectuer  
 
-Prise de renseignement sur le sujet (Solutions de central numérique, IVR, ..)
-Feuille de route du Workshop du 23 mars
+Prise de renseignement sur le sujet (Solutions de central numérique, IVR, ..)  
+Feuille de route du Workshop du 23 mars  
 Définir les étapes du projet
 
