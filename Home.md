@@ -6,7 +6,7 @@ http://web.univ-pau.fr/~gaspar/CNAM_MEMOIRE/CD_ROM/rapport/Rapport_de_stage_nalt
 
 #Discussions
 
-##10 mars 2015
+##10 mars 2015 - séance
 
 ###Partie théorique  
 - Recherche centrale numérique / IVR / applications / solutons (mandat)  
@@ -37,8 +37,9 @@ VoIP
 
 
 
-#Tâches à effectuer
+#Tâches à effectuer  
 
-
-
+Prise de renseignement sur le sujet (Solutions de central numérique, IVR, ..)
+Feuille de route du Workshop du 23 mars
+Définir les étapes du projet
 
