@@ -1,4 +1,4 @@
-#Lectures
+#Lectures (Sur Mendeley aussi)
 
 http://electronics.howstuffworks.com/interactive-voice-response.htm  
 http://web.univ-pau.fr/~gaspar/CNAM_MEMOIRE/CD_ROM/rapport/Rapport_de_stage_nalta.pdf
@@ -44,4 +44,10 @@ Comparer les différentes solutions
 Choisir la solution idéale selon les critères qui s'imposent pour le projet Paléo  
 Feuille de route du Workshop du 23 mars  
 Définir les étapes du projet
+
+#Prochaines dates 
+
+17 mars - Réunion avec M. Gaspoz - 14h00 - 15h30
+23 mars - Workshop scénographie II - HES-SO Master, Lausanne - 09h00 - 17h30  
+
 
