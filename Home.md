@@ -6,6 +6,8 @@ http://web.univ-pau.fr/~gaspar/CNAM_MEMOIRE/CD_ROM/rapport/Rapport_de_stage_nalt
 
 #Discussions
 
+##10 mars 2015
+
 ###Partie théorique  
 - Recherche centrale numérique / IVR / applications / solutons (mandat)  
 - Projet à mener - étapes de la migration  
