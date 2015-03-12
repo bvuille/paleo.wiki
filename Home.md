@@ -14,9 +14,9 @@ http://web.univ-pau.fr/~gaspar/CNAM_MEMOIRE/CD_ROM/rapport/Rapport_de_stage_nalt
 
 #Recherches
 
-Central numérique
-IVR
-VoIP
+*Central numérique
+*IVR
+*VoIP
 
 
 
