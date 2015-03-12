@@ -1,9 +1,3 @@
-#Lectures (Sur Mendeley aussi)
-
-http://electronics.howstuffworks.com/interactive-voice-response.htm  
-http://web.univ-pau.fr/~gaspar/CNAM_MEMOIRE/CD_ROM/rapport/Rapport_de_stage_nalta.pdf
-
-
 #Discussions
 
 ##10 mars 2015 - séance
@@ -51,3 +45,7 @@ Définir les étapes du projet
 23 mars - Workshop scénographie II - HES-SO Master, Lausanne - 09h00 - 17h30  
 
 
+#Lectures (Sur Mendeley aussi)
+
+http://electronics.howstuffworks.com/interactive-voice-response.htm  
+http://web.univ-pau.fr/~gaspar/CNAM_MEMOIRE/CD_ROM/rapport/Rapport_de_stage_nalta.pdf
