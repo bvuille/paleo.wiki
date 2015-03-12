@@ -40,6 +40,8 @@ VoIP
 #Tâches à effectuer  
 
 Prise de renseignement sur le sujet (Solutions de central numérique, IVR, ..)  
+Comparer les différentes solutions  
+Choisir la solution idéale selon les critères qui s'imposent pour le projet Paléo  
 Feuille de route du Workshop du 23 mars  
 Définir les étapes du projet
 
