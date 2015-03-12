@@ -47,7 +47,7 @@ Définir les étapes du projet
 
 #Prochaines dates 
 
-17 mars - Réunion avec M. Gaspoz - 14h00 - 15h30
+17 mars - Réunion avec M. Gaspoz - 14h00 - 15h30  
 23 mars - Workshop scénographie II - HES-SO Master, Lausanne - 09h00 - 17h30  
 
 
