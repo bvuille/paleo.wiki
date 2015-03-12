@@ -9,8 +9,10 @@ http://web.univ-pau.fr/~gaspar/CNAM_MEMOIRE/CD_ROM/rapport/Rapport_de_stage_nalt
 ###Partie théorique  
 - Recherche centrale numérique / IVR / applications / solutons (mandat)  
 - Projet à mener - étapes de la migration  
+
 ###Partie pratique  
 - Fonctionnalités en plus - questions/réponses, Page PHP affichage, ..  
+
 ###Partie présentation  
 - Graphiques - Nb appels traités, nb personnes qui ont essayé, ..  
 - Incidents  
