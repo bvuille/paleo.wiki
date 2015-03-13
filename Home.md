@@ -22,16 +22,16 @@
 
 Central numérique  
 IVR  
-VoIP
+VoIP  
 ToIP  
 PABX  
 IPBX  
-PBX
+PBX  
 soft phones  
-Protocole SIP
-Protocole IAX
-Produit packagée avec interface graphique (Aastra, Trixbox, Wisp-e FONISK, FreePBX, Proformatique - Avencall XIVO)
-Asterisk
+Protocole SIP  
+Protocole IAX  
+Produit packagée avec interface graphique (Aastra, Trixbox, Wisp-e FONISK, FreePBX, Proformatique - Avencall XIVO)  
+Asterisk  
 
 
 #Eléments problématiques
