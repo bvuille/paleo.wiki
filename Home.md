@@ -29,9 +29,9 @@ VoIP
 
 #Eléments problématiques
 
-Détails de la bande passante actuelle; est-elle satisfaisante pour accueillir du VoIP ?
-Quel type téléphone allons-nous sélectionner ? 
-Comment garantissons-nous la qualité du service ? (QoS)
+Détails de la bande passante actuelle; est-elle satisfaisante pour accueillir du VoIP ?  
+Quel type téléphone allons-nous sélectionner ?   
+Comment garantissons-nous la qualité du service ? (QoS)  
 
 #Tâches à effectuer  
 
